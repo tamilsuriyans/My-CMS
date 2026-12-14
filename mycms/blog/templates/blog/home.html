@@ -1,0 +1,20 @@
+{% extends 'blog/base.html' %}
+{% block content %}
+<div class="row">
+{% for post in posts %}
+<div class="col-md-4 mb-3">
+    <div class="card">
+        {% if post.image %}<img src="{{ post.image.url }}" class="card-img-top" height="200">{% endif %}
+        <div class="card-body">
+            <small class="text-muted">{{ post.category }} | {{ post.created_at }}</small>
+            <h5>{{ post.title }}</h5>
+            <p>{{ post.content|truncatewords:15 }}</p>
+            <a href="{% url 'detail' post.pk %}" class="btn btn-primary btn-sm">Read More</a>
+        </div>
+    </div>
+</div>
+{% empty %}
+<h3>No Posts Yet! Create One!</h3>
+{% endfor %}
+</div>
+{% endblock %}

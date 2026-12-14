@@ -1,0 +1,11 @@
+{% extends 'blog/base.html' %}
+{% block content %}
+<h1>{{ post.title }}</h1>
+<p>By {{ post.author }} | {{ post.category }}</p>
+{% if post.image %}<img src="{{ post.image.url }}" width="100%" class="mb-3">{% endif %}
+<p>{{ post.content }}</p>
+{% if user.is_superuser %}
+<a href="{% url 'edit' post.pk %}" class="btn btn-warning">Edit</a>
+<a href="{% url 'delete' post.pk %}" class="btn btn-danger">Delete</a>
+{% endif %}
+{% endblock %}

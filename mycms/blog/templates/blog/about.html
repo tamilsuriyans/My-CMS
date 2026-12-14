@@ -1,0 +1,33 @@
+{% extends 'blog/base.html' %}
+{% block content %}
+<div class="container mt-5">
+    <div class="text-center">
+        <h1>About Us</h1>
+        <p style="font-size:18px; color:#555; max-width:700px; margin: 20px auto;">
+            Welcome to <b>My CMS</b>
+            ! Here you can read daily latest news, trusted updates and top headlines.
+             This is a simple News Content Management System project built using Django.
+        </p>
+    </div>
+    <div class="row mt-5">
+        <div class="col-md-6">
+            <h3>Our Mission</h3>
+            <p>
+                Our mission is to deliver true and fast news to everyone.
+                 We believe that every person has the right to know what is happening around the world.
+            </p>
+        </div>
+        <div class="col-md-6">
+            <h3>What We Do</h3>
+            <ul>
+                <li>Publish Daily News</li>
+                <li>Cover Sports, Technology and Politics</li>
+                <li>Provide Trusted and Verified Updates</li>
+            </ul>
+        </div>
+    </div>
+    <div class="text-center mt-5">
+        <a href="{% url 'home' %}" class="btn btn-primary">Back to Home</a>
+    </div>
+</div>
+{% endblock %}

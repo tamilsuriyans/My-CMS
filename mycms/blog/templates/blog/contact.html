@@ -1,0 +1,19 @@
+{% extends 'blog/base.html' %}
+{% block content %}
+
+<div class="container mt-5 text-center">
+    <h1>Contact Us</h1>
+    <p style="font-size:18px; color:#555; max-width:600px; margin: 20px auto;">
+        If you have any questions, suggestions or feedback, feel free to contact us.
+    </p>
+
+    <div class="mt-4">
+        <p><b>Address:</b> Salem, Tamil Nadu, India</p>
+        <p><b>Phone:</b> +91 98765 43210</p>
+        <p><b>Email:</b> info@newscms.com</p>
+    </div>
+
+    <a href="{% url 'home' %}" class="btn btn-primary mt-3">Back to Home</a>
+</div>
+
+{% endblock %}
